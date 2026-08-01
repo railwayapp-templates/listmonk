@@ -113,8 +113,8 @@
           <td class="logo-cell" style="padding:28px 40px 20px;text-align:center;">
             <img src="https://yorubatones.com/images/yorubatones-logo-600.png"
                  alt="Yor&#xF9;b&#xE1; Tones"
-                 width="255" height="75"
-                 style="display:block;margin:0 auto;" />
+                 width="240" height="50"
+                 style="display:block;margin:0 auto;width:240px;height:50px;" />
           </td>
         </tr>
       </table>

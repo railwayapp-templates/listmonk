@@ -114,7 +114,8 @@ input[disabled] {
 }
 .header .logo img {
   width: auto;
-  max-width: 150px;
+  height: auto;
+  max-width: 220px;
 }
 
 .unsub-all {
