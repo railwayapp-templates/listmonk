@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Base images in the Dockerfile (listmonk and caddy). Dependabot opens a PR
+  # when a newer tag is published, so upgrades are deliberate: back up the
+  # database and read the release notes before merging a listmonk bump.
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    labels:
+      - "dependencies"

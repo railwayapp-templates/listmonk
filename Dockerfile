@@ -1,10 +1,10 @@
-FROM caddy:latest AS caddy
+FROM caddy:2.11.9 AS caddy
 
 COPY Caddyfile ./
 
 RUN caddy fmt --overwrite Caddyfile
 
-FROM listmonk/listmonk:latest
+FROM listmonk/listmonk:v6.2.0
 
 COPY static/ /listmonk/static/
 
