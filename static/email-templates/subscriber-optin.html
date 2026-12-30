@@ -1,0 +1,69 @@
+{{ define "subscriber-optin" }}
+{{ template "header" . }}
+
+<table class="body-wrap">
+  <tr>
+    <td class="container" style="padding:0;">
+
+      <!-- Logo header -->
+      <table style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td style="padding:28px 40px 20px;text-align:center;">
+            <img src="https://yorubatones.com/images/logo.png" alt="Yor&#xF9;b&#xE1; Tones" width="56" height="56"
+              style="display:block;margin:0 auto;border-radius:12px;" />
+          </td>
+        </tr>
+      </table>
+
+      <!-- Body -->
+      <table style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td style="padding:36px 40px 20px;">
+
+            <h3 style="margin:0 0 12px;color:#0F172A;font-size:22px;font-weight:700;">Confirm your subscription</h3>
+
+            <p style="margin:0 0 24px;color:#475569;font-size:15px;line-height:1.7;">
+              You have subscribed to marketing emails due to your interaction with Yor&#xF9;b&#xE1; Tones.
+            </p>
+
+            <table style="margin:0 0 28px;">
+              <tr>
+                <td style="border-radius:8px;background:#4A7F24;">
+                  <a href="{{ .OptinURL }}" class="button"
+                    style="display:inline-block;padding:13px 32px;color:#ffffff;font-size:15px;font-weight:600;text-decoration:none;font-family:Helvetica Neue,Arial,sans-serif;background:#4A7F24 !important;">
+                    Confirm my subscription
+                  </a>
+                </td>
+              </tr>
+            </table>
+
+            <p style="margin:0 0 8px;color:#94A3B8;font-size:13px;line-height:1.6;">
+              Ignore this message if you did not initiate the subscription.
+            </p>
+
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:0 40px 8px;">
+            <div style="border-top:1px solid #E2E8F0;"></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 40px 28px;text-align:center;">
+            <p style="margin:0;color:#94A3B8;font-size:12px;line-height:1.6;">
+              Questions? Contact us at <a href="mailto:hello@yorubatones.com"
+                style="color:#4A7F24;text-decoration:none;">project@yorubatones.com</a>
+            </p>
+            <p style="margin:8px 0 0;color:#CBD5E1;font-size:11px;">&copy; 2026 Yor&#xF9;b&#xE1; Tones. <a
+                href="https://yorubatones.com/terms.html">Terms</a> | <a
+                href="https://yorubatones.com/privacy.html">Privacy policy</a></p>
+          </td>
+        </tr>
+      </table>
+
+    </td>
+  </tr>
+</table>
+
+{{ template "footer" }}
+{{ end }}
